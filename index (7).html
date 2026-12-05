@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#0a2540">
+<title>دفتر ناخدا · مدیریت مالی شخصی</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e8eff1;--cd:#fbfcfc;--ink:#10243a;--mu:#5b6f80;--ac:#0e4a6b;--ac2:#d9e8ee;--br:#a8832f;--ln:#cbd8de;--bad:#b4402b;--wn:#a8751c;--ok:#2a7a5b;--hi:#eef3f5;--side:#0a2540}
+@media(prefers-color-scheme:dark){:root{--bg:#07131f;--cd:#0d2236;--ink:#e8eef2;--mu:#8aa3b5;--ac:#5fb3d4;--ac2:#12364d;--br:#d4b062;--ln:#1d3b54;--bad:#f08a72;--wn:#e6b860;--ok:#6fcf9f;--hi:#11293f;--side:#051220}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 Vazirmatn,Tahoma,sans-serif;display:flex;min-height:100vh}
+aside{width:224px;background:var(--side);color:#cfe0ea;padding:22px 14px;position:sticky;top:0;height:100vh;flex:none;border-inline-start:3px solid var(--br)}
+aside h1{font:700 22px Vazirmatn,Tahoma,sans-serif;margin:0 6px 22px;display:flex;align-items:center;gap:10px;color:#f3e7c6}
+nav a{display:block;padding:9px 14px;border-radius:4px;color:#a9c0cf;cursor:pointer;margin-bottom:2px;font-weight:500}
+nav a:hover{background:#ffffff10}nav a.on{background:#ffffff14;color:#f3e7c6;border-inline-start:3px solid var(--br);font-weight:700}
+.rope{height:6px;margin:16px 6px;background:repeating-linear-gradient(135deg,var(--br) 0 4px,transparent 4px 8px);opacity:.55;border-radius:3px}
+main{flex:1;padding:24px;max-width:1120px;min-width:0}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:10px;flex-wrap:wrap}
+.top h2{margin:0;font:800 26px Vazirmatn,Tahoma,sans-serif;color:var(--ac)}
+select,input{font:inherit;color:var(--ink);background:var(--cd);border:1px solid var(--ln);border-radius:5px;padding:8px 10px;width:100%}.top select{width:auto}
+button{font:inherit;cursor:pointer;border:1px solid var(--ln);background:var(--cd);color:var(--ink);border-radius:5px;padding:7px 14px}
+button.p{background:var(--br);border-color:var(--br);color:#10243a;font-weight:700}button.g{border:0;background:none;color:var(--mu);padding:3px 7px}button.g:hover{color:var(--ac)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0a2540,#0e4a6b);color:#fff;border-radius:6px;padding:26px 28px 40px;margin-bottom:16px;outline:1px solid var(--br);outline-offset:-6px}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:46px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 80' preserveAspectRatio='none'%3E%3Cpath d='M0 40Q150 0 300 40T600 40T900 40T1200 40V80H0Z' fill='%23fff' fill-opacity='.08'/%3E%3C/svg%3E") bottom/100% 100% no-repeat}
+.hero small{opacity:.8}.hero b{display:block;font:800 40px/1.5 Vazirmatn,Tahoma,sans-serif;color:#fff;margin:2px 0}.hero b u{font-size:16px;font-weight:500;text-decoration:none;opacity:.8;margin-inline-start:6px}.hero .hs{display:flex;gap:10px 30px;flex-wrap:wrap;margin-top:10px}.hero .hs span{display:flex;flex-direction:column;font-size:17px;font-weight:700}.hero .hs small{font-weight:400;font-size:12px}.hero .hs .nt{color:#f3dc9a}.sb{display:flex;height:9px;border-radius:9px;overflow:hidden;margin-top:16px;background:#ffffff22}.sb i{display:block}.lg{display:flex;gap:4px 14px;flex-wrap:wrap;margin-top:8px;font-size:12px;opacity:.9}.lg s{text-decoration:none}.lg s:before{content:'';display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--c);margin-inline-end:5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-bottom:16px}
+.c{background:var(--cd);border:1px solid var(--ln);border-radius:6px;padding:18px;margin-bottom:16px;outline:1px solid var(--ln);outline-offset:-5px}.g2 .c,.grid .c{margin:0}
+.c h3{margin:0 0 12px;font:700 19px Vazirmatn,Tahoma,sans-serif;color:var(--ac)}.c h3:before{content:"◆";color:var(--br);font-size:10px;margin-inline-end:8px;vertical-align:middle}
+.k small{color:var(--mu)}.k b{display:block;font-size:21px}.mu{color:var(--mu)}.bad{color:var(--bad)}.ok{color:var(--ok)}.wn{color:var(--wn)}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:9px 8px;text-align:start;border-bottom:1px solid var(--ln);white-space:nowrap}th{color:var(--mu);font-weight:500;background:var(--hi)}
+.dn{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.dn i{width:132px;height:132px;border-radius:50%;flex:none;-webkit-mask:radial-gradient(circle 40px,#0000 98%,#000);mask:radial-gradient(circle 40px,#0000 98%,#000)}
+.dn ul{list-style:none;margin:0;padding:0;flex:1;min-width:170px;font-size:13px}.dn li{display:flex;gap:8px;align-items:center;padding:2px 0}.dn li span{margin-inline-start:auto;color:var(--mu)}.dn b{width:10px;height:10px;border-radius:2px;flex:none}
+.bars{display:flex;gap:8px;align-items:flex-end}.bars>div{flex:1;text-align:center}.bb{height:140px;display:flex;gap:3px;align-items:flex-end;justify-content:center}.bb u{width:42%;max-width:22px;border-radius:3px 3px 0 0;display:block;min-height:2px}.bb .i{background:var(--ac)}.bb .x{background:var(--br)}.bars small{color:var(--mu);font-size:11px}
+.al{padding:10px 14px;border-radius:4px;margin-bottom:8px;background:var(--hi);border-inline-start:4px solid var(--mu)}.al.w{border-color:var(--wn)}.al.b{border-color:var(--bad)}.al.o{border-color:var(--ok)}.al b{display:block}.al span{color:var(--mu);font-size:13px}
+.bar{height:7px;background:var(--hi);border-radius:7px;overflow:hidden;margin-top:3px}.bar i{display:block;height:100%;background:var(--ac)}
+.poem{display:flex;gap:16px;align-items:center;background:linear-gradient(100deg,var(--cd),var(--hi))}.poem .q{font:700 64px/0.8 serif;color:var(--br);opacity:.6}.poem .pt{flex:1}
+.poem .fa{font:500 19px/2 Vazirmatn,Tahoma,sans-serif}.poem .en{font:italic 16px/1.6 Georgia,serif;direction:ltr;text-align:left;color:var(--ac);margin-bottom:4px}.poem .au{color:var(--br);font-weight:700;font-size:13px;margin-top:2px}.poem small{color:var(--mu)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.cal .h{text-align:center;color:var(--mu);font-size:12px;padding:4px}
+.cal .d{min-height:70px;border:1px solid var(--ln);border-radius:4px;padding:5px;cursor:pointer;background:var(--cd);font-size:13px}.cal .d:hover{border-color:var(--br)}.cal .d.t{background:var(--ac2)}.cal .d.s{outline:2px solid var(--br)}.cal .e{border:0;background:none;cursor:default}
+.cal .d i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:3px}.cal .d em{display:block;font-style:normal;font-size:10px;color:var(--mu);white-space:nowrap;overflow:hidden}
+dialog{border:1px solid var(--br);border-radius:8px;padding:22px;background:var(--cd);color:var(--ink);width:min(430px,94vw);max-height:90vh}dialog::backdrop{background:#04101ccc}
+dialog label{display:block;margin-bottom:10px;font-size:13px;color:var(--mu)}dialog h3{margin-top:0;font:700 22px Vazirmatn,Tahoma,sans-serif;color:var(--ac)}.row{display:flex;gap:8px;margin-top:14px}
+.em{text-align:center;color:var(--mu);padding:26px 0}
+@media(max-width:760px){.hero>svg.art{opacity:.14;min-width:100%}body{display:block}aside{position:fixed;bottom:0;top:auto;height:auto;width:100%;z-index:9;padding:6px;border-inline-start:0;border-top:3px solid var(--br)}aside h1,.rope{display:none}nav{display:flex;overflow-x:auto}nav a{white-space:nowrap}main{padding:14px 12px 84px}.hero b{font-size:32px}.cal .d{min-height:52px;padding:3px}.cal .d em{display:none}.poem .q{display:none}}
+.hero>*{position:relative;z-index:1}.hero>svg.art{position:absolute;z-index:0;inset:0 auto 0 0;height:100%;width:auto;min-width:52%;object-fit:cover;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 55%);mask-image:linear-gradient(to left,transparent 0,#000 55%);opacity:.5}
+.jd{display:flex;gap:6px;margin-top:4px}.jd select{flex:1;min-width:0}
+.al span{display:block}.al .ac{color:var(--ink);font-weight:500;margin-top:3px}details.c summary{cursor:pointer;font-weight:700}details.c ul{color:var(--mu);font-size:13px;padding-inline-start:18px}
+@media print{aside,button{display:none}}
+</style>
+</head>
+<body>
+<aside><h1><svg width="34" height="34" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="none" stroke="#d4b062" stroke-width="1.5"/><path d="M20 3l4 17-4 17-4-17z" fill="#d4b062"/><path d="M3 20l17-4 17 4-17 4z" fill="none" stroke="#d4b062"/></svg>دفتر ناخدا</h1><nav id="nav"></nav><div class="rope"></div></aside>
+<main><div class="top"><h2 id="ttl"></h2><div id="act" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"></div></div><div id="v"></div></main>
+<datalist id="lend"></datalist><datalist id="cinc"></datalist><datalist id="cexc"></datalist>
+<script>
+const $=s=>document.querySelector(s),sum=(a,f)=>a.reduce((s,x)=>s+(f?f(x):x),0),uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+const e=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fa=n=>Math.round(n||0).toLocaleString('fa-IR'),F=n=>fa(n);
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),td=()=>iso(new Date());
+const pd=d=>typeof d=='string'&&d.length==10?new Date(d+'T12:00:00'):new Date(d);
+const fD=new Intl.DateTimeFormat('fa-IR-u-ca-persian',{dateStyle:'medium'}),fY=new Intl.DateTimeFormat('fa-IR-u-ca-persian',{year:'numeric',month:'long'}),fMo=new Intl.DateTimeFormat('fa-IR-u-ca-persian',{month:'long'}),fK=new Intl.DateTimeFormat('en-u-ca-persian-nu-latn',{year:'numeric',month:'2-digit',day:'2-digit'});
+const D=d=>fD.format(pd(d)),LB={},LM={};
+const M=d=>{const dt=pd(d),p=fK.formatToParts(dt),y=(p.find(x=>x.type=='relatedYear')||p.find(x=>x.type=='year')).value,k=y+'/'+p.find(x=>x.type=='month').value;if(!LB[k]){LB[k]=fY.format(dt);LM[k]=fMo.format(dt)}return k};
+const jd=d=>+fK.formatToParts(d).find(x=>x.type=='day').value;
+const EXC=['خوراک','مسکن','حمل‌ونقل','قبض و شارژ','سلامت','آموزش','تفریح','پوشاک','اقساط','خرید دارایی','سایر'],INC=['حقوق','کسب‌وکار','سرمایه‌گذاری','هدیه','سایر'];
+const LIM0={'خوراک':25,'مسکن':35,'حمل‌ونقل':12,'قبض و شارژ':8,'سلامت':10,'آموزش':10,'تفریح':10,'پوشاک':8,'اقساط':35,'سایر':10};
+let S=JSON.parse(localStorage.getItem('fin')||'null')||{banks:[],tx:[],ins:[],assets:[],rates:{},rd:{},lim:LIM0};
+const save=()=>localStorage.setItem('fin',JSON.stringify(S));
+const NEED=['خوراک','مسکن','حمل‌ونقل','قبض و شارژ','سلامت','آموزش','اقساط'];
+(function(){if(!S.cats){const l=S.lim||{};S.cats={exp:EXC.map(n=>({n,p:l[n]??LIM0[n]??0,a:0,t:n=='خرید دارایی'?'asset':NEED.includes(n)?'need':'want'})),inc:[...INC]}}if(!S.risk)S.risk='متعادل';S.ins.forEach(i=>{if(i.pa==null){i.pa=i.paid?i.amount:0;i.pays=i.paid&&i.tx?[{tx:i.tx,amt:i.amount,date:''}]:[]}});save()})();
+const rem=i=>Math.max(0,i.amount-(i.pa||0));
+const catOpts=(ty,cur)=>{const l=ty=='income'?[...S.cats.inc]:S.cats.exp.map(c=>c.n);if(cur&&!l.includes(cur))l.push(cur);return[['','— انتخاب کنید —'],...l.map(x=>[x,x]),['__new__','＋ دسته‌ی جدید…']]};
+const lim=(c,inc)=>{const v=[];if(c.p>0&&inc>0)v.push(inc*c.p/100);if(c.a>0)v.push(c.a);return v.length?Math.min(...v):0};
+function addCat(k,n){if(k=='income'){if(!S.cats.inc.includes(n))S.cats.inc.push(n)}else if(!S.cats.exp.some(c=>c.n==n))S.cats.exp.push({n,p:0,a:0,t:'want'});save()}
+let cm=M(new Date()),view='dash',sd=td();
+const C=['#0e4a6b','#b08d3c','#2a9d8f','#c1553b','#5b6fb3','#7aa6b8','#8a6d3b','#3d6b5a','#a45c7a','#64748b'];
+const KINDS={'نقدی':['وجه نقد','سپرده بانکی'],'غیرنقدی':['طلا','سکه','دلار','یورو','سهام بورس','صندوق بورسی','طلای دیجیتال','ارز دیجیتال','ملک','خودرو','سایر']};
+const UN={'طلا':'گرم','سکه':'عدد','دلار':'دلار','یورو':'یورو','سهام بورس':'سهم','صندوق بورسی':'واحد','طلای دیجیتال':'گرم','ارز دیجیتال':'واحد'};
+const bn=id=>(S.banks.find(b=>b.id==id)||{}).name||'—',aval=a=>a.qty*(S.rates[a.name]??1);
+const ks=()=>[...new Set([...S.tx.map(t=>M(t.date)),...S.ins.map(i=>M(i.due)),M(new Date()),cm])].sort();
+function st(m){const t=S.tx.filter(x=>M(x.date)==m),inc=sum(t.filter(x=>x.type=='income'),x=>x.amount),ex=t.filter(x=>x.type=='expense'),con=sum(ex.filter(x=>x.nature!='asset'),x=>x.amount),inv=sum(ex.filter(x=>x.nature=='asset'),x=>x.amount),cats={};ex.filter(x=>x.nature!='asset').forEach(x=>cats[x.cat]=(cats[x.cat]||0)+x.amount);return{inc,con,inv,cats,ex:con+inv,sv:inc?(inc-con)/inc*100:0}}
+const tot=()=>{const b=sum(S.banks,x=>x.balance),a=sum(S.assets,aval),cash=b+sum(S.assets.filter(x=>x.cls=='نقدی'),aval),debt=sum(S.ins,rem);return{b,a,cash,debt,net:b+a}};
+const ast=()=>{const by={};S.assets.forEach(a=>by[a.kind]=(by[a.kind]||0)+aval(a));const b=sum(S.banks,x=>x.balance);if(b)by['حساب‌های بانکی']=b;return Object.entries(by).filter(x=>x[1]>0).sort((x,y)=>y[1]-x[1]).map(([l,v])=>({l,v}))};
+function dn(items,lg=1){const T=sum(items,x=>x.v);if(!T)return'<div class=em>داده‌ای ثبت نشده</div>';let a=0;const g=items.map((x,i)=>{const s=a;a+=x.v/T*100;return`${C[i%C.length]} ${s}% ${a}%`}).join();return`<div class=dn><i style="background:conic-gradient(${g})"></i>${lg?`<ul>${items.map((x,i)=>`<li><b style="background:${C[i%C.length]}"></b>${e(x.l)}<span>${fa(x.v/T*100)}٪ · ${F(x.v)}</span></li>`).join('')}</ul>`:''}</div>`}
+const pl=it=>{const T=sum(it,x=>x.v);return T?it.map((x,i)=>`<div style="margin:8px 0"><div style="display:flex;justify-content:space-between;font-size:13px"><span>${e(x.l)}</span><span class=mu>${fa(x.v/T*100)}٪ · ${F(x.v)}</span></div><div class=bar><i style="width:${x.v/T*100}%;background:${C[i%C.length]}"></i></div></div>`).join(''):''};
+const sec=it=>it.length?dn(it,0)+pl(it):'<div class=em>داده‌ای ثبت نشده</div>';
+function bars(ms){const ss=ms.map(st),mx=Math.max(1,...ss.flatMap(s=>[s.inc,s.ex]));return`<div class=bars>${ms.map((m,i)=>`<div><div class=bb><u class=i style="height:${ss[i].inc/mx*100}%"></u><u class=x style="height:${ss[i].ex/mx*100}%"></u></div><small>${LM[m]}</small></div>`).join('')}</div><small class=mu><span style="color:var(--ac)">■</span> درآمد &nbsp; <span style="color:var(--br)">■</span> هزینه</small>`}
+const tb=(h,r)=>r.length?`<div class=tw><table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${r.map(x=>`<tr>${x.map(y=>`<td>${y}</td>`).join('')}</tr>`).join('')}</table></div>`:'<div class=em>هنوز چیزی ثبت نشده. با دکمه بالا شروع کنید.</div>';
+const k=(l,v,s='',c='')=>`<div class="c k"><small>${l}</small><b class="${c}">${v}</b><small>${s}</small></div>`;
+const btn=(c,id)=>`<button class=g onclick="ed('${c}','${id}')">ویرایش</button><button class=g onclick="del('${c}','${id}')">حذف</button>`;
+/* جمله روز */
+const P=[
+{a:'حافظ',t:'شب تاریک و بیم موج و گردابی چنین هایل / کجا دانند حال ما سبکباران ساحل‌ها'},
+{a:'حافظ',t:'کشتی شکستگانیم ای باد شرطه برخیز / باشد که بازبینیم دیدار آشنا را'},
+{a:'حافظ',t:'در دایره قسمت ما نقطه تسلیمیم / لطف آنچه تو اندیشی حکم آنچه تو فرمایی'},
+{a:'سعدی',t:'بنی‌آدم اعضای یکدیگرند / که در آفرینش ز یک گوهرند'},
+{a:'سعدی (گلستان)',t:'توانگری به هنر است نه به مال، و بزرگی به عقل است نه به سال'},
+{a:'فردوسی',t:'توانا بود هر که دانا بود / ز دانش دل پیر برنا بود'},
+{a:'مولوی',t:'آب کم جو تشنگی آور به دست / تا بجوشد آبت از بالا و پست'},
+{a:'مولوی',t:'ای برادر تو همه اندیشه‌ای / مابقی خود استخوان و ریشه‌ای'},
+{a:'خیام',t:'از جمله رفتگان این راه دراز / باز آمده‌ای کو که به ما گوید راز'},
+{a:'Alfred Tennyson — Ulysses',en:'To strive, to seek, to find, and not to yield.',t:'کوشیدن، جستن، یافتن، و تسلیم نشدن.'},
+{a:'William Shakespeare — Julius Caesar',en:'There is a tide in the affairs of men, which, taken at the flood, leads on to fortune.',t:'در کار آدمیان جزر و مدّی هست که اگر در اوجِ مدّ دریابی‌اش، به بختیاری می‌رساند.'},
+{a:'Samuel T. Coleridge — The Rime of the Ancient Mariner',en:'Water, water, every where, nor any drop to drink.',t:'آب، همه‌جا آب، و حتی یک قطره برای نوشیدن نه.'},
+{a:'Lord Byron — Childe Harold',en:'Roll on, thou deep and dark blue Ocean — roll!',t:'بغلت، ای اقیانوس ژرف و آبی‌تیره، بغلت!'},
+{a:'Rudyard Kipling — If',en:'If you can dream — and not make dreams your master.',t:'اگر می‌توانی رؤیا ببینی و رؤیا را ارباب خود نکنی.'},
+{a:'Emily Dickinson',en:'Hope is the thing with feathers.',t:'امید چیزی است پردار.'},
+{a:'Johann W. von Goethe — Faust',en:'Es irrt der Mensch, solang er strebt.',t:'تا آدمی در تلاش است، خطا می‌کند.'}];
+let pi=Math.floor(Date.now()/864e5)%P.length;
+const ART='<svg class="art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260"><defs><linearGradient id="ak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071a2e"/><stop offset=".55" stop-color="#14587a"/><stop offset="1" stop-color="#e6bd70"/></linearGradient><linearGradient id="as" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a6a8a"/><stop offset="1" stop-color="#06203a"/></linearGradient><radialGradient id="an"><stop offset="0" stop-color="#fff3c9"/><stop offset="1" stop-color="#f3dc9a"/></radialGradient></defs><rect fill="url(#ak)"/><g fill="#fff3c9"><circle cx="60" cy="30" r="1.6"/><circle cx="120" cy="58" r="1.2"/><circle cx="210" cy="22" r="1.5"/><circle cx="330" cy="40" r="1.2"/><circle cx="470" cy="24" r="1.6"/><circle cx="545" cy="62" r="1.2"/><circle cx="410" cy="70" r="1"/></g><circle cx="430" cy="162" r="46" fill="url(#an)" opacity=".95"/><rect y="168" width="600" height="92" fill="url(#as)"/><g stroke="#f3dc9a" stroke-linecap="round" opacity=".55"><path d="M395 176h70" stroke-width="3"/><path d="M405 186h50" stroke-width="2.5"/><path d="M413 196h34" stroke-width="2"/><path d="M420 206h20" stroke-width="2"/></g><g fill="#05172a"><path d="M120 176h210q-12 30-46 32H162q-34-4-42-32z"/><path d="M330 176l34-12-8 12z"/></g><g stroke="#05172a" stroke-width="3" stroke-linecap="round"><path d="M178 176V76M226 176V52M274 176V86M120 176l-30-22"/></g><g fill="#f3e7c6"><path d="M152 88q26 8 52 0v66q-26 8-52 0z"/><path d="M200 64q26 8 52 0v90q-26 8-52 0z"/><path d="M250 98q24 7 48 0v56q-24 7-48 0z"/><path d="M336 158l-52-8v-48z" opacity=".9"/></g><path d="M226 52v-14l22 6z" fill="#b08d3c"/><g fill="none" stroke="#f3e7c6" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"><path d="M20 196q20-8 40 0t40 0 40 0M300 214q20-8 40 0t40 0 40 0M440 232q20-8 40 0t40 0 40 0M60 236q20-8 40 0t40 0 40 0"/></g><g transform="translate(540 205)" opacity=".9"><circle r="26" fill="none" stroke="#d4b062" stroke-width="1.5"/><path d="M0-30l5 25 25 5-25 5-5 25-5-25-25-5 25-5z" fill="#d4b062"/></g></svg>';
+const np=()=>{pi=(pi+1+Math.floor(Math.random()*(P.length-1)))%P.length;render()};
+const poem=()=>{const p=P[pi];return`<div class="c poem"><div class=q>❝</div><div class=pt>${p.en?`<div class=en>${e(p.en)}</div><div class=fa>${e(p.t)}</div><small>ترجمه آزاد</small>`:p.t.split(' / ').map(l=>`<div class=fa>${e(l)}</div>`).join('')}<div class=au>— ${e(p.a)}</div></div><button class=g onclick="np()">شعر دیگر</button></div>`};
+/* تاریخ شمسی */
+const fn=n=>n.toLocaleString('fa-IR',{useGrouping:false}),MN=['فروردین','اردیبهشت','خرداد','تیر','مرداد','شهریور','مهر','آبان','آذر','دی','بهمن','اسفند'],dv=(a,b)=>Math.trunc(a/b);
+function g2j(gy,gm,gd){const gdm=[0,31,59,90,120,151,181,212,243,273,304,334];let jy;if(gy>1600){jy=979;gy-=1600}else{jy=0;gy-=621}const g2=gm>2?gy+1:gy;let days=365*gy+dv(g2+3,4)-dv(g2+99,100)+dv(g2+399,400)-80+gd+gdm[gm-1];jy+=33*dv(days,12053);days%=12053;jy+=4*dv(days,1461);days%=1461;if(days>365){jy+=dv(days-1,365);days=(days-1)%365}const jm=days<186?1+dv(days,31):7+dv(days-186,30),jd=1+(days<186?days%31:(days-186)%30);return[jy,jm,jd]}
+function j2g(jy,jm,jd){let gy;if(jy>979){gy=1600;jy-=979}else gy=621;let days=365*jy+dv(jy,33)*8+dv(jy%33+3,4)+78+jd+(jm<7?(jm-1)*31:(jm-7)*30+186);gy+=400*dv(days,146097);days%=146097;if(days>36524){days--;gy+=100*dv(days,36524);days%=36524;if(days>=365)days++}gy+=4*dv(days,1461);days%=1461;if(days>365){gy+=dv(days-1,365);days=(days-1)%365}let gd=days+1;const sa=[0,31,(gy%4==0&&gy%100!=0)||gy%400==0?29:28,31,30,31,30,31,31,30,31,30,31];let gm;for(gm=0;gm<13;gm++){if(gd<=sa[gm])break;gd-=sa[gm]}return[gy,gm,gd]}
+const jdim=(y,m)=>m<7?31:m<12?30:(g2j(...j2g(y,12,30))[1]==12?30:29);
+function jpick(h){const w=document.createElement('div');w.className='jd';h.before(w);let[y,m,dd]=g2j(...h.value.split('-').map(Number));const cy=g2j(...td().split('-').map(Number))[0],y0=Math.min(cy,y)-3,y1=Math.max(cy,y)+12;
+const put=()=>{const g=j2g(y,m,dd);h.value=g[0]+'-'+String(g[1]).padStart(2,'0')+'-'+String(g[2]).padStart(2,'0')};
+const draw=()=>{const n=jdim(y,m);if(dd>n)dd=n;w.innerHTML=`<select>${Array.from({length:n},(_,i)=>`<option value=${i+1} ${i+1==dd?'selected':''}>${fn(i+1)}</option>`).join('')}</select><select>${MN.map((x,i)=>`<option value=${i+1} ${i+1==m?'selected':''}>${x}</option>`).join('')}</select><select>${Array.from({length:y1-y0+1},(_,i)=>`<option value=${y0+i} ${y0+i==y?'selected':''}>${fn(y0+i)}</option>`).join('')}</select>`;const[a,b,c]=w.children;a.onchange=()=>{dd=+a.value;put()};b.onchange=()=>{m=+b.value;draw();put()};c.onchange=()=>{y=+c.value;draw();put()}};
+draw();put()}
+/* فرم */
+function form(t,fs,v,ok){const d=document.createElement('dialog');d.innerHTML=`<form method=dialog><h3>${t}</h3>${fs.map(f=>`<label>${f.l}${f.t=='select'?`<select name=${f.k} ${f.r?'required':''} ${f.add?`data-add=${f.add}`:''}>${f.o.map(o=>{const[a,b]=Array.isArray(o)?o:[o,o];return`<option value="${e(a)}" ${v[f.k]==a?'selected':''}>${e(b)}</option>`}).join('')}</select>`:f.t=='date'?`<input type=hidden name=${f.k} value="${e(v[f.k]||td())}">`:`<input name=${f.k} type=${f.t||'text'} value="${e(v[f.k]??'')}" ${f.t=='number'?'step=any':''} ${f.list?`list=${f.list}`:''} ${f.r?'required':''}>`}</label>`).join('')}<div class=row><button class=p>ذخیره</button><button type=button onclick="this.closest('dialog').close()">انصراف</button></div></form>`;document.body.append(d);d.showModal();d.querySelectorAll('select[data-add]').forEach(s=>s.onchange=()=>{if(s.value!='__new__')return;const n=(prompt('نام دسته‌ی جدید؟')||'').trim();if(!n){s.value='';return}addCat(s.dataset.add,n);s.insertBefore(new Option(n,n),s.lastElementChild);s.value=n});d.querySelectorAll('input[type=hidden]').forEach(jpick);d.onclose=()=>d.remove();d.querySelector('form').onsubmit=ev=>{const o={};new FormData(ev.target).forEach((x,q)=>o[q]=x);fs.forEach(f=>{if(f.t=='number')o[f.k]=+o[f.k]||0});ok(o)}}
+const bo=()=>[['','بدون بانک / نقدی'],...S.banks.map(b=>[b.id,b.name])];
+const FD={
+banks:()=>[{k:'name',l:'نام بانک',r:1},{k:'type',l:'نوع حساب',t:'select',o:['جاری','سپرده / پس‌انداز','قرض‌الحسنه','کارت اعتباری','سایر']},{k:'card',l:'۴ رقم آخر کارت / حساب'},{k:'balance',l:'موجودی فعلی (تومان)',t:'number'},{k:'note',l:'توضیحات'}],
+tx:(ty,cur)=>ty=='income'?[{k:'amount',l:'مبلغ درآمد (تومان)',t:'number',r:1},{k:'date',l:'تاریخ',t:'date',r:1},{k:'cat',l:'منبع درآمد',t:'select',o:catOpts('income',cur),add:'income',r:1},{k:'bank',l:'واریز به بانک',t:'select',o:bo()},{k:'note',l:'توضیحات'}]:[{k:'amount',l:'مبلغ هزینه (تومان)',t:'number',r:1},{k:'date',l:'تاریخ',t:'date',r:1},{k:'cat',l:'نوع هزینه',t:'select',o:catOpts('expense',cur),add:'expense',r:1},{k:'nature',l:'ماهیت هزینه',t:'select',o:[['cons','مصرفی'],['asset','تبدیل به دارایی (مثل خرید طلا)']]},{k:'bank',l:'پرداخت از بانک',t:'select',o:bo()},{k:'note',l:'توضیحات'}],
+ins:()=>[{k:'title',l:'عنوان قسط',r:1},{k:'amount',l:'مبلغ هر قسط',t:'number',r:1},{k:'due',l:'تاریخ سررسید',t:'date',r:1},{k:'cat',l:'دسته‌بندی',t:'select',o:['وام بانکی','خرید اقساطی','خودرو','مسکن','تحصیل','سایر']},{k:'lender',l:'پلتفرم / قسط‌دهنده (مثلاً اسنپ‌پی، بانک ملی)',list:'lend',r:1},{k:'payer',l:'پرداخت‌کننده',t:'select',o:['خودم','همسر','خانواده','شرکت']},{k:'bank',l:'پرداخت از بانک',t:'select',o:bo()},{k:'n',l:'تعداد قسط ماهانه (ثبت یکجا)',t:'number'},{k:'note',l:'توضیحات'}],
+assets:()=>[{k:'cls',l:'دسته',t:'select',o:['نقدی','غیرنقدی']},{k:'kind',l:'نوع دارایی',t:'select',o:[...KINDS['نقدی'],...KINDS['غیرنقدی']]},{k:'name',l:'نام (طلا ۱۸ عیار، نماد سهم، بیت‌کوین…)'},{k:'sub',l:'نوع سهام / توضیح (عادی، حق‌تقدم، صندوق…)'},{k:'qty',l:'مقدار (گرم، عدد، سهم…)',t:'number',r:1},{k:'rate',l:'نرخ هر واحد (تومان)',t:'number'}]};
+const ap=(t,s)=>{const b=S.banks.find(x=>x.id==t.bank);if(b)b.balance+=(t.type=='income'?1:-1)*t.amount*s};
+function ed(c,id,pre){const old=id?S[c].find(x=>x.id==id):null,ty=old?old.type:(pre||{}).type||'expense',fs=c=='tx'?FD.tx(ty,old&&old.cat):FD[c]();if(old&&c=='ins')fs.splice(fs.findIndex(f=>f.k=='n'),1);
+const ttl=c=='tx'?(old?'ویرایش ':'ثبت ')+(ty=='income'?'درآمد':'هزینه'):old?'ویرایش':'افزودن';
+form(ttl,fs,old||pre||(c=='tx'?{date:td()}:c=='ins'?{due:td(),n:1}:c=='assets'?{cls:'غیرنقدی',kind:'طلا'}:{}),o=>{
+if(c=='tx'){if(old)ap(old,-1);o.type=ty;o.nature=ty=='income'?'cons':(o.nature||'cons')}
+if(c=='assets'){o.name=o.name.trim()||o.kind;if(o.rate>0){S.rates[o.name]=o.rate;S.rd[o.name]=td()}else if(!(o.name in S.rates))S.rates[o.name]=o.cls=='نقدی'?1:0;delete o.rate}
+if(c=='ins'&&!old){const n=Math.max(1,o.n|0);delete o.n;for(let i=0;i<n;i++){const d=pd(o.due);d.setMonth(d.getMonth()+i);S.ins.push({...o,id:uid(),due:iso(d),title:n>1?`${o.title} (${i+1}/${n})`:o.title,paid:false,pa:0,pays:[]})}save();render();return}
+if(old){Object.assign(old,o);if(c=='ins')old.paid=(old.pa||0)>=old.amount-.5}else S[c].push({...o,id:uid(),paid:false,pa:0,pays:[]});
+if(c=='tx')ap(old||S.tx.at(-1),1);save();render()})}
+function del(c,id){if(!confirm('حذف شود؟'))return;const x=S[c].find(y=>y.id==id);if(c=='tx')ap(x,-1);if(c=='ins')(x.pays||[]).forEach(p=>{const t=S.tx.find(y=>y.id==p.tx);if(t){ap(t,-1);S.tx=S.tx.filter(y=>y!=t)}});S[c]=S[c].filter(y=>y!=x);save();render()}
+function pay(id){const i=S.ins.find(x=>x.id==id),r=rem(i);if(!r)return;
+form('ثبت پرداخت — '+i.title,[{k:'amount',l:`مبلغ پرداختی (باقی‌مانده: ${F(r)} تومان)`,t:'number',r:1},{k:'date',l:'تاریخ پرداخت',t:'date'},{k:'bank',l:'پرداخت از بانک',t:'select',o:bo()}],{amount:r,date:td(),bank:i.bank},o=>{const amt=Math.min(Math.max(0,o.amount),r);if(!amt)return;const t={id:uid(),type:'expense',amount:amt,date:o.date,cat:'اقساط',nature:'cons',bank:o.bank,note:i.title+(amt<i.amount?' (پرداخت بخشی)':'')};S.tx.push(t);ap(t,1);i.pa=(i.pa||0)+amt;(i.pays=i.pays||[]).push({tx:t.id,amt,date:o.date});i.paid=i.pa>=i.amount-.5;save();render()})}
+function unpay(id){const i=S.ins.find(x=>x.id==id),p=(i.pays||[]).at(-1);if(!p||!confirm('آخرین پرداخت ('+F(p.amt)+' تومان) لغو شود؟'))return;i.pays.pop();const t=S.tx.find(y=>y.id==p.tx);if(t){ap(t,-1);S.tx=S.tx.filter(y=>y!=t)}i.pa=Math.max(0,(i.pa||0)-p.amt);i.paid=false;save();render()}
+function setRate(n,v){S.rates[n]=+v||0;S.rd[n]=td();save();render()}
+/* مشاور هوشمند */
+const CLS=['نقد و سپرده','طلا و سکه','ارز','سهام و دارایی ریسکی'],KC={'وجه نقد':0,'سپرده بانکی':0,'طلا':1,'سکه':1,'طلای دیجیتال':1,'دلار':2,'یورو':2,'سهام بورس':3,'صندوق بورسی':3,'ارز دیجیتال':3};
+const RK={'محافظه‌کار':[45,30,15,10],'متعادل':[25,30,15,30],'جسورانه':[15,25,15,45]};
+function pfo(){const v=[0,0,0,0];v[0]+=Math.max(0,sum(S.banks,b=>b.balance));S.assets.forEach(x=>{const c=KC[x.kind];if(c!=null)v[c]+=aval(x)});return v}
+function adv(){
+const s=st(cm),T=tot(),L=[],A=(l,p,t,d,act)=>L.push({l,p,t,d,act}),inc=s.inc,now=td(),isCur=cm==M(new Date());
+const cs=S.cats.exp.filter(c=>c.t!='asset'),kn=new Set(cs.map(c=>c.n));
+const rows=cs.map(c=>{const sp=s.cats[c.n]||0,l=lim(c,inc);return{...c,sp,l,over:l&&sp>l?sp-l:0}}),overs=rows.filter(r=>r.over).sort((x,y)=>y.over-x.over),orph=Object.entries(s.cats).filter(([n])=>!kn.has(n));
+const needSp=sum(rows.filter(r=>r.t=='need'),r=>r.sp),wantSp=sum(rows.filter(r=>r.t!='need'),r=>r.sp)+sum(orph,x=>x[1]);
+const insM=S.ins.filter(i=>M(i.due)==cm),dti=sum(insM,x=>x.amount),unpaid=sum(insM.filter(i=>!i.paid),rem);
+const prevs=ks().filter(m=>m<cm&&st(m).con>0).slice(-3),ess=m=>{const q=st(m);return sum(S.cats.exp.filter(c=>c.t=='need'),c=>q.cats[c.n]||0)};
+let es=prevs.length?sum(prevs,ess)/prevs.length:ess(cm);if(!es)es=prevs.length?sum(prevs,m=>st(m).con)/prevs.length:s.con;
+const pf=pfo(),pt=sum(pf),tg=RK[S.risk]||RK['متعادل'],cash=T.cash,mo=es>0?cash/es:0,gap=Math.max(0,6*es-cash),surNow=Math.max(0,inc-s.con-unpaid),drift=tg.map((t,i)=>pt?pf[i]/pt*100-t:-t);
+const bi=[1,2,3].sort((x,y)=>drift[x]-drift[y])[0],dest=es>0&&mo<6?'صندوق اضطراری (حساب جدا و نقدشونده)':CLS[bi],mf=n=>n.toFixed(1).replace('.','٫');
+/* فوری: معوقه و موجودی */
+const od=S.ins.filter(i=>!i.paid&&i.due<now);if(od.length){const tb2=[...S.banks].sort((x,y)=>y.balance-x.balance)[0],o=sum(od,rem);A('b',1,`${fa(od.length)} قسط معوق، جمعاً ${F(o)} تومان`,'تأخیر معمولاً جریمه دارد و سابقه‌ی پرداخت را خراب می‌کند.',tb2&&tb2.balance>=o?`همین امروز از «${e(tb2.name)}» (موجودی ${F(tb2.balance)}) تسویه کنید.`:'قبل از هر خرج دیگری این اقساط را تسویه کنید.')}
+const soon=iso(new Date(Date.now()+7*864e5)),sn=S.ins.filter(i=>!i.paid&&i.due>=now&&i.due<=soon);
+if(sn.length)A('w',2,`${fa(sn.length)} قسط تا ۷ روز آینده سررسید دارد`,`جمع ${F(sum(sn,rem))} تومان.`,'');
+const byb={};sn.forEach(i=>{if(i.bank)byb[i.bank]=(byb[i.bank]||0)+rem(i)});
+Object.entries(byb).forEach(([id,n])=>{const b=S.banks.find(x=>x.id==id);if(b&&b.balance<n)A('b',1,`موجودی «${e(b.name)}» برای اقساط هفته‌ی آینده کافی نیست`,`اقساط ${F(n)} تومان، موجودی ${F(b.balance)} تومان.`,`قبل از سررسید ${F(n-b.balance)} تومان به این حساب منتقل کنید.`)});
+if(!inc)A('',3,'درآمد این ماه ثبت نشده','سقف‌های درصدی، نرخ پس‌انداز و برنامه‌ی ماه بعد بدون درآمد محاسبه نمی‌شوند.','درآمدهای این ماه را وارد کنید.');
+if(inc&&s.con+unpaid>inc){const k=s.con+unpaid-inc;A('b',1,'خرج و اقساط این ماه از درآمد بیشتر شده',`کسری ${F(k)} تومان: خرج مصرفی ${F(s.con)} + اقساط پرداخت‌نشده ${F(unpaid)} در برابر درآمد ${F(inc)}.`,overs.length?`اول از دسته‌هایی که از سقف گذشته‌اند کم کنید (${overs.slice(0,2).map(r=>'«'+e(r.n)+'»').join(' و ')}). کسری را از نقدینگی جبران کنید، نه از فروش دارایی بلندمدت.`:'خرج غیرضروری را متوقف کنید و کسری را از نقدینگی جبران کنید.')}
+/* سقف دسته‌ها */
+overs.slice(0,3).forEach(r=>{const pv=prevs.map(m=>st(m).cats[r.n]||0),av=pv.length?sum(pv)/pv.length:0;A('w',2,`«${e(r.n)}» ${F(r.over)} تومان از سقف گذشته`,`خرج ${F(r.sp)} در برابر سقف ${F(r.l)} (${fa(r.sp/r.l*100)}٪ سقف)${av?`؛ میانگین ${fa(pv.length)} ماه قبل: ${F(av)}`:''}.`,r.t=='need'?'این دسته ضروری است؛ بررسی کنید کدام اقلام بالا رفته‌اند. اگر سقف واقع‌بینانه نبود، در «بودجه» اصلاحش کنید.':`این دسته غیرضروری است: تا پایان ماه خرج جدید نکنید. اگر ماه بعد زیر سقف بمانید ${F(r.over)} تومان آزاد می‌شود که می‌تواند به «${dest}» برود.`)});
+if(overs.length>3)A('w',2,`${fa(overs.length-3)} دسته‌ی دیگر هم از سقف گذشته‌اند`,`مجموع تجاوز همه‌ی دسته‌ها ${F(sum(overs,r=>r.over))} تومان است.`,'');
+if(isCur){const el=Math.max(1,jd(new Date())),[yy,mm]=cm.split('/').map(Number),td2=jdim(yy,mm);if(el>=5)rows.filter(r=>r.l&&!r.over&&r.sp>0).forEach(r=>{const pj=r.sp/el*td2;if(pj>r.l*1.05){const dl=td2-el;A('w',2,`«${e(r.n)}» با این روند از سقف می‌گذرد`,`تا امروز ${F(r.sp)} (${fa(r.sp/r.l*100)}٪ سقف)؛ پیش‌بینی پایان ماه ${F(pj)} در برابر سقف ${F(r.l)}.`,dl>0?`برای ماندن زیر سقف، تا پایان ماه روزانه حداکثر ${F((r.l-r.sp)/dl)} تومان در این دسته خرج کنید.`:'')}})}
+rows.forEach(r=>{if(r.over||!inc)return;const pv=prevs.map(m=>st(m).cats[r.n]||0),av=pv.length?sum(pv)/pv.length:0;if(av>0&&r.sp>av*1.3&&r.sp-av>inc*.02)A('',3,`«${e(r.n)}» ${fa((r.sp/av-1)*100)}٪ بالاتر از میانگین`,`این ماه ${F(r.sp)} در برابر میانگین ${F(av)} در ${fa(pv.length)} ماه قبل.`,'ببینید موقتی بوده یا الگوی جدید است؛ اگر پایدار است، سقف را آگاهانه تغییر دهید.')});
+/* ۵۰/۳۰/۲۰ و پس‌انداز */
+if(inc){const np=needSp/inc*100,wp=wantSp/inc*100;
+if(wp>30){const cut=wantSp-inc*.3,top=[...rows.filter(r=>r.t!='need'),...orph.map(([n,v])=>({n,sp:v}))].sort((x,y)=>y.sp-x.sp).slice(0,2).map(r=>'«'+e(r.n)+'»').join(' و ');A('w',3,`خرج غیرضروری ${fa(wp)}٪ درآمد است (راهنما ≈ ۳۰٪)`,`حدود ${F(cut)} تومان بیش از حد راهنما.`,`بزرگ‌ترین سهم: ${top}. کم کردن همین‌ها ${F(cut)} تومان به پس‌انداز اضافه می‌کند.`)}
+if(np>50)A(np>70?'b':'w',np>70?2:3,`هزینه‌های ضروری ${fa(np)}٪ درآمد است (راهنما ≈ ۵۰٪)`,'وقتی ضروری‌ها سنگین باشند، در ماه‌های کم‌درآمد ریسک کسری بالا می‌رود و جایی برای پس‌انداز نمی‌ماند.','به‌جای کم کردن خرج‌های کوچک، ساختار را ببینید: اجاره، وام، حمل‌ونقل یا افزایش درآمد. در درآمد پایین، قاعده‌ی ۶۰/۲۰/۲۰ یا ۷۰/۲۰/۱۰ واقع‌بینانه‌تر است.');
+const n20=inc*.2-(inc-s.con);
+if(s.sv<10)A('b',2,`پس‌انداز فقط ${fa(s.sv)}٪ درآمد است`,'هدف پایه ۲۰٪ است (شامل خرید دارایی و پس‌انداز نقد).',`برای رسیدن به ۲۰٪ ماهانه ${F(n20)} تومان بیشتر باید کنار بگذارید. اصل «اول پس‌انداز، بعد خرج»: همان روز دریافت درآمد این مبلغ را جدا کنید.`);
+else if(s.sv<20)A('w',3,`پس‌انداز ${fa(s.sv)}٪ درآمد است`,'هدف ۲۰٪ است.',`ماهانه ${F(n20)} تومان دیگر لازم است؛ آن را از دسته‌های غیرضروری تأمین کنید.`);
+else A('o',4,`پس‌انداز ${fa(s.sv)}٪ درآمد`,'بالاتر از هدف پایه‌ی ۲۰٪ است.','')}
+/* نسبت اقساط به درآمد */
+if(inc&&dti){const r=dti/inc*100,g=igrp().filter(x=>x.rn&&x.nx),idle=Math.max(0,cash-6*es);let best=null;g.forEach(x=>{const f=x.nx.amount/x.ra;if(!best||f>best.f)best={...x,f}});
+const tip=best?`گزینه‌ی پیشنهادی: تسویه‌ی «${e(best.t)}» (${F(best.ra)} تومان) ماهانه ${F(best.nx.amount)} آزاد می‌کند و نسبت را به ${fa((dti-best.nx.amount)/inc*100)}٪ می‌رساند${idle>=best.ra?' و نقدینگی مازاد شما برای آن کافی است':''}. پیش از تسویه، تخفیف یا جریمه‌ی تسویه‌ی زودهنگام را از قرارداد بپرسید.`:'';
+if(r>43)A('b',1,`اقساط ${fa(r)}٪ درآمد را می‌خورد`,'بالای ۴۳٪ معمولاً «ریسک بالا» است؛ یک شوک درآمدی می‌تواند به عقب‌افتادن اقساط برسد.','تا رسیدن به زیر ۳۶٪ هیچ قسط یا وام جدیدی نگیرید. '+tip);
+else if(r>36)A('w',2,`اقساط ${fa(r)}٪ درآمد است (راهنما ≤ ۳۶٪)`,'در محدوده‌ی پرفشار هستید و جای کمی برای شوک می‌ماند.','قسط جدید نگیرید. '+tip);
+else if(r>20)A('',3,`اقساط ${fa(r)}٪ درآمد است`,'قابل‌مدیریت است؛ برای هزینه‌های غیر از اجاره، راهنمای معمول ۱۵ تا ۲۰٪ است.',tip);
+else A('o',4,`نسبت اقساط به درآمد ${fa(r)}٪`,'در محدوده‌ی سالم است.','')}
+/* صندوق اضطراری */
+if(es>0){const c=surNow*.5,mt=c>0?Math.ceil(gap/c):0,msg=`نقدینگی شما برای ${mf(mo)} ماه هزینه‌ی ضروری کافی است (هزینه‌ی ضروری ماهانه ≈ ${F(es)} تومان). هدف ۳ تا ۶ ماه است؛ اگر درآمدتان نوسان دارد ۶ ماه یا بیشتر.`,act=`هدف ۶ ماه: ${F(6*es)} تومان، کسری ${F(gap)}. ${c>0?`با ماهانه ${F(c)} تومان حدود ${fa(mt)} ماه طول می‌کشد. آن را در حسابی جدا و نقدشونده نگه دارید، نه سهام.`:'اول باید مازاد ماهانه مثبت شود.'}`;
+if(mo<1)A('b',1,'تقریباً هیچ ذخیره‌ی اضطراری ندارید',msg,act);else if(mo<3)A('b',2,'صندوق اضطراری زیر ۳ ماه است',msg,act);else if(mo<6)A('w',3,'صندوق اضطراری هنوز به ۶ ماه نرسیده',msg,act);else A('o',4,'صندوق اضطراری مناسب است',msg,'')}
+/* ترکیب دارایی */
+if(pt>0){const idle=es>0?cash-6*es:0;if(es>0&&idle>es*.5)A('w',3,`${F(idle)} تومان نقد مازاد دارید`,'نقدینگی شما بیش از ۶ ماه هزینه‌ی ضروری است و مازادش در تورم ارزش خود را از دست می‌دهد.',`آن را پله‌ای (مثلاً در ۴ مرحله‌ی هفتگی) به «${CLS[bi]}» منتقل کنید که از هدفش عقب است.`);
+drift.forEach((d,i)=>{if(i==0&&es>0&&mo<6)return;if(d<=-5&&i>0)A(d<=-10?'w':'',3,`«${CLS[i]}» ${fa(-d)} واحد درصد کمتر از هدف`,`وزن فعلی ${fa(pf[i]/pt*100)}٪ در برابر هدف ${fa(tg[i])}٪ (پروفایل ${S.risk}).`,`چیزی نفروشید؛ پس‌اندازهای جدید را اول به «${CLS[i]}» بدهید تا وزن اصلاح شود.`);else if(d>=5)A(d>=10?'w':'',3,`«${CLS[i]}» ${fa(d)} واحد درصد بیش از هدف`,`وزن فعلی ${fa(pf[i]/pt*100)}٪ در برابر هدف ${fa(tg[i])}٪.`,'خرید جدید در این گروه را متوقف کنید؛ فروش فقط وقتی لازم است که پول جدید برای اصلاح کافی نباشد (هزینه‌ی معامله و اسپرد).')})}
+const good=rows.filter(r=>r.l&&r.sp>0&&r.sp/r.l<.6).sort((x,y)=>x.sp/x.l-y.sp/y.l).slice(0,2);good.forEach(r=>A('o',4,`«${e(r.n)}» خوب مدیریت شده`,`${fa(r.sp/r.l*100)}٪ سقف مصرف شده؛ ${F(r.l-r.sp)} تومان باقی مانده.`,''));
+if(S.ins.length&&!od.length)A('o',4,'قسط معوقی ندارید','پرداخت منظم اقساط یعنی ریسک کمتر و هزینه‌ی دیرکرد صفر.','');
+/* برنامه ماه بعد */
+const md=mdays(cm),nm=md.length?M(new Date(md.at(-1).getTime()+864e5)):cm,nIns=sum(S.ins.filter(i=>!i.paid&&M(i.due)==nm),rem),spPlan=sum(rows,r=>r.l?Math.min(r.sp,r.l):r.sp)+sum(orph,x=>x[1]),planSur=Math.max(0,inc-spPlan-nIns),pln=[];
+if(planSur>0){let rest=planSur;if(es>0&&mo<6){const sh=Math.min(gap,planSur*(mo<3?.6:.35));if(sh>0){pln.push(['صندوق اضطراری (حساب جدا و نقدشونده)',sh]);rest-=sh}}
+const u=[1,2,3].map(i=>Math.max(0,-drift[i])),us=sum(u),ts=tg[1]+tg[2]+tg[3],w=us>0?u.map(x=>x/us):[1,2,3].map(i=>tg[i]/ts);[1,2,3].forEach((i,k)=>{const x=rest*w[k];if(x>=1)pln.push([CLS[i],x])})}
+L.sort((x,y)=>x.p-y.p);return{L,pln,planSur,nIns,ex:sum(overs,r=>r.over),mo,es,gap,spPlan}}
+const al=x=>`<div class="al ${x.l}"><b>${x.t}</b><span>${x.d}</span>${x.act?`<span class=ac>◂ ${x.act}</span>`:''}</div>`;
+/* صفحه‌ها */
+const gk=i=>i.title.replace(/\s*\(\d+\/\d+\)\s*$/,'').trim();
+function igrp(){const g={};S.ins.forEach(i=>{const k=gk(i)+'|'+(i.lender||'');(g[k]=g[k]||{t:gk(i),l:i.lender||'نامشخص',a:[]}).a.push(i)});return Object.values(g).map(x=>{const u=x.a.filter(i=>!i.paid).sort((p,q)=>p.due<q.due?-1:1),p=x.a.filter(i=>i.paid);return{...x,n:x.a.length,pn:p.length,rn:u.length,pa:sum(x.a,i=>i.pa||0),ra:sum(x.a,rem),ta:sum(x.a,i=>i.amount),nx:u[0]}}).sort((p,q)=>q.ra-p.ra)}
+const V={
+dash(){const T=tot(),s=st(cm),a=adv(),nx=S.ins.filter(i=>!i.paid).sort((x,y)=>x.due<y.due?-1:1).slice(0,5),ms=ks().filter(x=>x<=M(new Date())).slice(-6);
+return`<div class=hero>${ART}<small>کل دارایی (بانک‌ها + دارایی‌ها)</small><b>${F(T.net)}<u>تومان</u></b><div class=hs><span><small>موجودی بانک‌ها</small>${F(T.b)}</span><span><small>دارایی‌ها</small>${F(T.a)}</span><span><small>اقساط باقی‌مانده</small>${F(T.debt)}</span><span class=nt><small>خالص پس از اقساط</small>${F(T.net-T.debt)}</span></div>${(()=>{const q=ast(),t=sum(q,x=>x.v);return t?`<div class=sb>${q.map((x,i)=>`<i style="width:${x.v/t*100}%;background:${C[i%C.length]}"></i>`).join('')}</div><div class=lg>${q.slice(0,5).map((x,i)=>`<s style="--c:${C[i%C.length]}">${e(x.l)} ${fa(x.v/t*100)}٪</s>`).join('')}</div>`:''})()}</div>
+${poem()}
+<div class=grid>${k('درآمد این ماه',F(s.inc),'تومان','ok')}${k('هزینه مصرفی',F(s.con),'تومان','bad')}${k('تبدیل به دارایی',F(s.inv),'تومان')}${k('نرخ پس‌انداز',fa(s.sv)+'٪',s.sv>=20?'عالی':'هدف ۲۰٪',s.sv>=20?'ok':'wn')}</div>
+<div class=g2><div class=c><h3>هزینه‌ها بر اساس نوع</h3>${dn(Object.entries(s.cats).sort((x,y)=>y[1]-x[1]).map(([l,v])=>({l,v})))}</div><div class=c><h3>روند ماهانه</h3>${bars(ms)}</div></div>
+<div class=g2><div class=c><h3>هشدار و پیشنهاد</h3>${a.L.slice(0,4).map(al).join('')||'<div class=em>همه‌چیز آرام است</div>'}<button onclick="go('adv')">همه پیشنهادها</button></div>
+<div class=c><h3>اقساط پیش رو</h3>${nx.length?tb(['عنوان','سررسید','مبلغ'],nx.map(i=>[e(i.title),D(i.due),F(rem(i))])):'<div class=em>قسط بازی نیست</div>'}</div></div>`},
+cal(){const days=mdays(cm),off=days.length?(days[0].getDay()+1)%7:0,now=td(),mp={};
+S.tx.forEach(t=>{(mp[t.date]=mp[t.date]||{i:0,x:0,n:[]})[t.type=='income'?'i':'x']+=t.amount});S.ins.filter(i=>!i.paid).forEach(i=>{(mp[i.due]=mp[i.due]||{i:0,x:0,n:[]}).n.push(i)});
+const s=st(cm),dueS=sum(S.ins.filter(i=>!i.paid&&M(i.due)==cm),rem),dt=S.tx.filter(t=>t.date==sd),di=S.ins.filter(i=>i.due==sd);
+return`<div class=grid>${k('درآمد ماه',F(s.inc),'','ok')}${k('هزینه ماه',F(s.ex),'','bad')}${k('اقساط سررسید این ماه',F(dueS),'تومان','wn')}</div>
+<div class=c><div class=cal>${'شیدسچپج'.split('').map(h=>`<div class=h>${h}</div>`).join('')}${Array(off).fill('<div class="d e"></div>').join('')}${days.map(d=>{const q=iso(d),m=mp[q]||{i:0,x:0,n:[]};return`<div class="d ${q==now?'t':''} ${q==sd?'s':''}" onclick="sd='${q}';render()"><b>${fa(jd(d))}</b><div>${m.i?'<i style="background:var(--ok)"></i>':''}${m.x?'<i style="background:var(--bad)"></i>':''}${m.n.length?'<i style="background:var(--br)"></i>':''}</div>${m.n.length?`<em>${e(m.n[0].title)}</em>`:m.x?`<em>${F(m.x)}</em>`:''}</div>`}).join('')}</div><small class=mu><span class=ok>●</span> درآمد &nbsp; <span class=bad>●</span> هزینه &nbsp; <span style="color:var(--br)">●</span> سررسید قسط</small></div>
+<div class=c><h3>${D(sd)}</h3><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><button onclick="ed('tx',0,{type:'income',date:sd})">+ درآمد</button><button onclick="ed('tx',0,{type:'expense',date:sd})">+ هزینه</button><button onclick="ed('ins',0,{due:sd,n:1})">+ قسط</button></div>
+${dt.length||di.length?tb(['مورد','نوع','مبلغ',''],[...dt.map(t=>[e(t.cat+(t.note?' · '+t.note:'')),t.type=='income'?'<span class=ok>درآمد</span>':'<span class=bad>هزینه</span>',F(t.amount),btn('tx',t.id)]),...di.map(i=>[e(i.title),`<span class=wn>سررسید قسط${i.paid?' (پرداخت‌شده)':''}</span>`,F(i.amount),`<button class=g onclick="${i.paid?'unpay':'pay'}('${i.id}')">${i.paid?'لغو پرداخت':'پرداخت'}</button>`])]):'<div class=em>رویدادی در این روز نیست</div>'}</div>`},
+banks(){return`<div class=grid>${k('جمع موجودی',F(tot().b),'تومان')}</div><div class=c>${tb(['بانک','نوع','کارت/حساب','موجودی',''],S.banks.map(b=>[e(b.name),e(b.type),e(b.card||'—'),F(b.balance),btn('banks',b.id)]))}</div>${xl()}`},
+tx(){const t=S.tx.filter(x=>M(x.date)==cm).sort((a,b)=>a.date<b.date?1:-1),s=st(cm);return`<div class=grid>${k('درآمد',F(s.inc),'','ok')}${k('هزینه',F(s.ex),'','bad')}${k('مانده',F(s.inc-s.ex))}</div><div class=c>${tb(['تاریخ','نوع','دسته','ماهیت','بانک','مبلغ','توضیح',''],t.map(x=>[D(x.date),x.type=='income'?'<span class=ok>درآمد</span>':'<span class=bad>هزینه</span>',e(x.cat),x.type=='income'?'—':x.nature=='asset'?'دارایی':'مصرفی',e(bn(x.bank)),F(x.amount),e(x.note||''),btn('tx',x.id)]))}</div>`},
+ins(){const l=[...S.ins].sort((a,b)=>a.due<b.due?-1:1),now=td(),G=igrp(),by={},bt={};G.forEach(x=>{by[x.l]=(by[x.l]||0)+x.ra;bt[x.l]=(bt[x.l]||0)+x.ta});
+const it=o=>Object.entries(o).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).map(([l,v])=>({l,v})),ri=it(by),rt=sum(ri,x=>x.v),top=ri[0];
+return`<div class=grid>${k('باقی‌مانده',F(tot().debt),'تومان','bad')}${k('پرداخت‌شده',F(sum(S.ins,i=>i.pa||0)),'تومان','ok')}${k('اقساط باز',fa(G.filter(x=>x.rn).length),'مورد')}${k('سررسید این ماه',F(sum(S.ins.filter(i=>!i.paid&&M(i.due)==cm),rem)),'تومان','wn')}</div>
+<div class=c><h3>وضعیت هر قسط: چقدر پرداخت شده، چقدر مانده</h3>${tb(['قسط','پلتفرم','پیشرفت','پرداخت‌شده','باقی‌مانده','قسط باقی','سررسید بعدی'],G.map(x=>[e(x.t),e(x.l),`<div style="min-width:110px"><div class=bar><i style="width:${x.ta?x.pa/x.ta*100:0}%"></i></div><small class=mu>${fa(x.pn)} از ${fa(x.n)} قسط · ${fa(x.ta?x.pa/x.ta*100:0)}٪</small></div>`,F(x.pa),`<b class="${x.ra?'bad':'ok'}">${x.ra?F(x.ra):'تسویه شد ✓'}</b>`,fa(x.rn),x.nx?D(x.nx.due):'—']))}</div>
+<div class=g2><div class=c><h3>سهم پلتفرم‌ها از اقساط باقی‌مانده</h3>${top?`<p>بیشترین سهم: <b>${e(top.l)}</b> با ${fa(top.v/rt*100)}٪ (${F(top.v)} تومان)</p>`:''}${sec(ri)}</div><div class=c><h3>سهم پلتفرم‌ها از کل اقساط</h3>${sec(it(bt))}</div></div>
+<div class=c><h3>همه‌ی اقساط</h3>${tb(['عنوان','سررسید','مبلغ','دسته','پلتفرم','پرداخت‌کننده','بانک','وضعیت',''],l.map(i=>[e(i.title),D(i.due),F(i.amount),e(i.cat),e(i.lender||'—'),e(i.payer),e(bn(i.bank)),`<div style="min-width:140px">${i.paid?'<span class=ok>تسویه ✓</span>':`<div class=bar><i style="width:${(i.pa||0)/i.amount*100}%"></i></div><small class=mu>${(i.pa||0)>0?'پرداخت‌شده '+F(i.pa)+' · ':''}مانده ${F(rem(i))}</small>`}<div>${i.paid?'':`<button class="p" onclick="pay('${i.id}')">${i.due<now?'معوق — پرداخت':'ثبت پرداخت'}</button>`}${(i.pa||0)>0?`<button class=g onclick="unpay('${i.id}')">لغو آخرین پرداخت</button>`:''}</div></div>`,btn('ins',i.id)]))}</div>`},
+assets(){const T=tot(),nm=[...new Set(S.assets.map(a=>a.name))];
+return`<div class=grid>${k('کل دارایی',F(T.net),'تومان')}${k('نقدی',F(T.cash),'تومان')}${k('غیرنقدی',F(T.net-T.cash),'تومان')}</div>
+<div class=c><h3>نرخ روز (با تغییر نرخ، ارزش خودکار محاسبه می‌شود)</h3>${nm.length?`<div class=tw><table>${nm.map(n=>`<tr><td>${e(n)}</td><td style="width:200px"><input type=number step=any value="${S.rates[n]||''}" onchange="setRate(this.dataset.n,this.value)" data-n="${e(n)}" placeholder="نرخ هر واحد"></td><td class=mu>${S.rd[n]?'به‌روز: '+D(S.rd[n]):''}</td></tr>`).join('')}</table></div>`:'<div class=em>با افزودن دارایی، نرخ‌ها اینجا ظاهر می‌شوند.</div>'}</div>
+<div class=c><h3>ترکیب دارایی</h3>${dn(ast())}</div>
+<div class=c>${tb(['دسته','نوع','نام','توضیح','مقدار','نرخ','ارزش',''],S.assets.map(a=>[a.cls,e(a.kind),e(a.name),e(a.sub||'—'),fa(a.qty)+' '+(UN[a.kind]||''),F(S.rates[a.name]),'<b>'+F(aval(a))+'</b>',btn('assets',a.id)]))}</div>`},
+rep(){const ms=ks().filter(x=>x<=M(new Date())),s=st(cm),T=tot(),mt=S.tx.filter(x=>x.type=='income'&&M(x.date)==cm),g=(a,f)=>Object.entries(a.reduce((o,x)=>(o[f(x)]=(o[f(x)]||0)+x.amount,o),{})).sort((x,y)=>y[1]-x[1]).map(([l,v])=>({l,v}));
+return`<div class=g2><div class=c><h3>هزینه بر اساس نوع — ${LB[cm]}</h3>${sec(Object.entries(s.cats).sort((x,y)=>y[1]-x[1]).map(([l,v])=>({l,v})))}</div><div class=c><h3>درآمد بر اساس منبع — ${LB[cm]}</h3>${sec(g(mt,x=>x.cat))}<h3 style="margin-top:18px">درآمد به تفکیک بانک</h3>${sec(g(mt,x=>bn(x.bank)))}</div></div>
+<div class=g2><div class=c><h3>ترکیب دارایی (درصد هر نوع)</h3>${sec(ast())}</div><div class=c><h3>نقدی در برابر غیرنقدی</h3>${sec([{l:'نقدی و بانک',v:T.cash},{l:'غیرنقدی',v:T.net-T.cash}].filter(x=>x.v>0))}<h3 style="margin-top:18px">روند ۶ ماه اخیر</h3>${bars(ms.slice(-6))}</div></div>
+<div class=c><h3>مقایسه ماه‌ها</h3>${tb(['ماه','درآمد','هزینه مصرفی','تبدیل به دارایی','پس‌انداز'],ms.map(m=>{const q=st(m);return[LB[m],F(q.inc),F(q.con),F(q.inv),`<span class="${q.sv>=20?'ok':q.sv<10?'bad':'wn'}">${fa(q.sv)}٪</span>`]}))}</div>
+<div class=c><h3>ابزارها</h3><div style="display:flex;gap:8px;flex-wrap:wrap"><button onclick="go('bud')">بودجه و سقف دسته‌ها</button><button onclick="csv()">خروجی CSV</button><button onclick="print()">چاپ / PDF</button><button onclick="bk()">پشتیبان JSON</button><button onclick="$('#imp').click()">بازیابی پشتیبان</button><button class=bad onclick="rs()">پاک‌کردن همه داده‌ها</button><input id=imp type=file accept=.json hidden onchange="im(this.files[0])"></div><p class=mu style="font-size:13px">داده‌ها فقط روی همین مرورگر ذخیره می‌شوند؛ پشتیبان بگیرید.</p></div>`},
+bud(){const s=st(cm),inc=s.inc,cs=S.cats.exp.filter(c=>c.t!='asset'),kn=new Set(cs.map(c=>c.n)),xt=Object.keys(s.cats).filter(n=>!kn.has(n)).map(n=>({n,p:0,a:0,t:'want',x:1}));let tl=0,ts=0,no=0,tx=0;
+const rw=[...cs,...xt].map(c=>{const i=S.cats.exp.indexOf(c),sp=s.cats[c.n]||0,lp=c.p>0&&inc>0?inc*c.p/100:0,la=c.a>0?c.a:0,l=lp&&la?Math.min(lp,la):lp||la,bd=lp&&la?(lp<=la?' <small class=mu>(درصدی)</small>':' <small class=mu>(مبلغی)</small>'):'',r=l?sp/l:0;ts+=sp;if(l){tl+=l;if(sp>l){no++;tx+=sp-l}}
+const col=!l?'var(--mu)':r>1?'var(--bad)':r>=.8?'var(--wn)':'var(--ok)';
+return[e(c.n)+(c.x?' <small class=mu>(خارج از لیست)</small>':''),c.t=='need'?'ضروری':'غیرضروری',c.p?fa(c.p)+'٪':'—',c.a?F(c.a):'—',l?F(l)+bd:'بدون سقف',F(sp),l?`<div style="min-width:120px"><div class=bar><i style="width:${Math.min(100,r*100)}%;background:${col}"></i></div><small style="color:${col}">${fa(r*100)}٪ محقق شد</small></div>`:'—',!l?'—':sp>l?`<b class=bad>${F(sp-l)} بیش از حد</b>`:`<span class=ok>${F(l-sp)} مانده</span>`,c.x?'':`<button class=g onclick="cedit('exp',${i})">ویرایش</button><button class=g onclick="cdel('exp',${i})">حذف</button>`]});
+return`<div class=grid>${k('جمع سقف‌ها',F(tl),'تومان در ماه')}${k('خرج مصرفی',F(ts),'تومان','bad')}${k('دسته‌های عبورکرده',fa(no),'مورد',no?'bad':'ok')}${k('جمع تجاوز از سقف',F(tx),'تومان',tx?'bad':'ok')}</div>
+<div class=c><h3>سقف و میزان تحقق هر دسته — ${LB[cm]}</h3>${inc?'':'<p class=mu style="font-size:13px">سقف‌های درصدی بعد از ثبت درآمد این ماه فعال می‌شوند. اگر هم درصد و هم مبلغ بگذارید، سقف کوچک‌تر ملاک است.</p>'}${tb(['دسته','ماهیت','سقف ٪','سقف مبلغ','سقف مؤثر','خرج‌شده','تحقق','وضعیت',''],rw)}</div>
+<div class=c><h3>منابع درآمد</h3>${tb(['منبع','دریافتی این ماه',''],S.cats.inc.map((n,i)=>[e(n),F(sum(S.tx.filter(t=>t.type=='income'&&t.cat==n&&M(t.date)==cm),t=>t.amount)),`<button class=g onclick="cedit('inc',${i})">ویرایش</button><button class=g onclick="cdel('inc',${i})">حذف</button>`]))}</div>`},
+adv(){const a=adv(),gr=[[1,'فوری'],[2,'مهم'],[3,'قابل‌بهبود'],[4,'نقاط قوت']],rk=S.risk||'متعادل';
+return`<div class=c><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><b>پروفایل ریسک</b><select style="width:auto" onchange="S.risk=this.value;save();render()">${Object.keys(RK).map(x=>`<option ${x==rk?'selected':''}>${x}</option>`).join('')}</select></div><p class=mu style="font-size:13px;margin:8px 0 0">هدف تخصیص دارایی مالی: ${CLS.map((c,i)=>c+' '+fa(RK[rk][i])+'٪').join(' · ')}</p></div>
+${gr.map(([p,n])=>{const x=a.L.filter(y=>y.p==p);return x.length?`<div class=c><h3>${n}</h3>${x.map(al).join('')}</div>`:''}).join('')||'<div class=c><div class=em>برای تحلیل، درآمد و هزینه‌ی این ماه را ثبت کنید.</div></div>'}
+<div class=c><h3>برنامه‌ی پیشنهادی ماه بعد</h3>${a.planSur>0?`<p>اگر خرج هر دسته از سقفش فراتر نرود و اقساط ماه بعد (${F(a.nIns)} تومان) پرداخت شود، مازاد پیش‌بینی‌شده <b>${F(a.planSur)} تومان</b> است${a.ex>0?`؛ همین ماه ${F(a.ex)} تومان خرج بیش از سقف داشتید`:''}. پیشنهاد تقسیم:</p>${a.pln.map(([n,v])=>`<div style="margin:8px 0">${n} — <b>${F(v)} تومان</b> (${fa(v/a.planSur*100)}٪)<div class=bar><i style="width:${v/a.planSur*100}%"></i></div></div>`).join('')}<ol class=mu style="font-size:13px;padding-inline-start:18px"><li>همان روز دریافت درآمد، این مبالغ را جدا کنید (اول پس‌انداز، بعد خرج).</li><li>خرید طلا، ارز یا سهام را در چند پله‌ی مساوی (مثلاً ۴ هفته) انجام دهید تا ریسک زمان‌بندی کم شود.</li><li>هر فصل وزن دارایی‌ها را با هدف مقایسه کنید؛ اگر ≥ ۵ واحد درصد فاصله بود، پول جدید را به گروه عقب‌مانده بدهید.</li></ol>`:'<p class=mu>با داده‌ی فعلی مازادی برای ماه بعد پیش‌بینی نمی‌شود. اول کسری یا تجاوز از سقف‌ها را برطرف کنید و درآمد را ثبت کنید.</p>'}</div>
+<details class=c><summary>این پیشنهادها بر چه پایه‌ای است؟</summary><ul><li>قاعده‌ی ۵۰/۳۰/۲۰: حدود ۵۰٪ درآمد برای نیازها، ۳۰٪ برای خواسته‌ها و ۲۰٪ برای پس‌انداز و تسویه‌ی بدهی. چارچوب است، نه الزام؛ در درآمد پایین ۶۰/۲۰/۲۰ یا ۷۰/۲۰/۱۰ هم رایج است.</li><li>نسبت اقساط به درآمد: زیر ۳۶٪ خوب، بالای ۴۳٪ پرخطر. برای مستأجرها راهنمای ۱۵ تا ۲۰٪ (بدون احتساب اجاره) هم هست.</li><li>صندوق اضطراری: ۳ تا ۶ ماه هزینه‌ی ضروری، در حساب نقدشونده؛ با درآمد ناپایدار ۶ ماه یا بیشتر.</li><li>تنوع و بازتعادل: وقتی وزن یک گروه ≈ ۵ واحد درصد از هدف فاصله گرفت اصلاح کنید و ترجیحاً با پول جدید، نه فروش، تا هزینه‌ی معامله و اسپرد کم شود.</li><li>هشدار روند: خرج تا امروز را به کل روزهای ماه تعمیم می‌دهیم تا قبل از رسیدن به سقف خبر بگیرید.</li><li>نقد مازاد بر ذخیره‌ی اضطراری در تورم ارزش از دست می‌دهد؛ این بخش بر پایه‌ی استدلال عمومی است و هدف‌های پروفایل‌ها نمونه و قابل‌اتکا به شرایط شما نیست.</li></ul></details>
+<p class=mu style="font-size:12px">این تحلیل بر پایه‌ی داده‌های خودتان و قواعد عمومی مالی شخصی است و توصیه‌ی مالی یا سرمایه‌گذاری تخصصی نیست.</p>`}};
+function xfer(){if(S.banks.length<2)return alert('برای انتقال، حداقل دو بانک ثبت کنید');
+form('انتقال بین بانک‌ها',[{k:'from',l:'از بانک',t:'select',o:S.banks.map(b=>[b.id,b.name+' — '+F(b.balance)])},{k:'to',l:'به بانک',t:'select',o:S.banks.map(b=>[b.id,b.name])},{k:'amount',l:'مبلغ (تومان)',t:'number',r:1},{k:'fee',l:'کارمزد (اختیاری)',t:'number'},{k:'date',l:'تاریخ',t:'date'},{k:'note',l:'توضیحات'}],{date:td(),from:S.banks[0].id,to:S.banks[1].id},o=>{
+if(o.from==o.to||!(o.amount>0))return alert('مبدأ و مقصد باید متفاوت و مبلغ مثبت باشد');
+const f=S.banks.find(b=>b.id==o.from),t=S.banks.find(b=>b.id==o.to);f.balance-=o.amount;t.balance+=o.amount;let fx=null;
+if(o.fee>0){if(!S.cats.exp.some(c=>c.n=='کارمزد بانکی'))S.cats.exp.push({n:'کارمزد بانکی',p:0,a:0,t:'need'});fx={id:uid(),type:'expense',amount:o.fee,date:o.date,cat:'کارمزد بانکی',nature:'cons',bank:o.from,note:'کارمزد انتقال'};S.tx.push(fx);ap(fx,1)}
+(S.xf=S.xf||[]).push({id:uid(),...o,fx:fx&&fx.id});save();render()})}
+function xdel(id){if(!confirm('این انتقال حذف و موجودی‌ها برگردانده شود؟'))return;const x=S.xf.find(y=>y.id==id),f=S.banks.find(b=>b.id==x.from),t=S.banks.find(b=>b.id==x.to);if(f)f.balance+=x.amount;if(t)t.balance-=x.amount;const fx=S.tx.find(y=>y.id==x.fx);if(fx){ap(fx,-1);S.tx=S.tx.filter(y=>y!=fx)}S.xf=S.xf.filter(y=>y!=x);save();render()}
+const xl=()=>`<div class=c><h3>انتقال‌های بین بانکی</h3>${tb(['تاریخ','از','به','مبلغ','کارمزد','توضیح',''],[...(S.xf||[])].sort((a,b)=>a.date<b.date?1:-1).map(x=>[D(x.date),e(bn(x.from)),e(bn(x.to)),F(x.amount),x.fee?F(x.fee):'—',e(x.note||''),`<button class=g onclick="xdel('${x.id}')">حذف</button>`]))}<small class=mu>انتقال بین بانک‌ها درآمد یا هزینه حساب نمی‌شود و فقط موجودی دو بانک را جابه‌جا می‌کند.</small></div>`;
+function mdays(key){const o=[],b=new Date();b.setHours(12,0,0,0);for(let i=-400;i<=400;i++){const d=new Date(b.getTime()+i*864e5);if(M(d)==key)o.push(d)}return o}
+function nav(n){const d=mdays(cm)[0];cm=M(new Date(d.getTime()+(n>0?32:-1)*864e5));sd=iso(mdays(cm)[0]);render()}
+function csv(){const r=[['تاریخ','نوع','دسته','ماهیت','بانک','مبلغ','توضیح'],...S.tx.map(x=>[x.date,x.type=='income'?'درآمد':'هزینه',x.cat,x.nature=='asset'?'دارایی':'مصرفی',bn(x.bank),x.amount,x.note||''])];dl('\ufeff'+r.map(a=>a.map(c=>`"${String(c).replace(/"/g,'""')}"`).join(',')).join('\n'),'transactions.csv','text/csv')}
+function dl(t,n,m){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:m}));a.download=n;a.click()}
+const bk=()=>dl(JSON.stringify(S),'finance-backup.json','application/json');
+function im(f){const r=new FileReader();r.onload=()=>{try{S=JSON.parse(r.result);save();render()}catch{alert('فایل نامعتبر است')}};r.readAsText(f)}
+function rs(){if(confirm('همه داده‌ها پاک شود؟')&&confirm('مطمئنید؟ برگشت‌پذیر نیست.')){localStorage.removeItem('fin');location.reload()}}
+const NAV=[['dash','داشبورد'],['cal','تقویم مالی'],['tx','درآمد و هزینه'],['bud','بودجه و دسته‌ها'],['banks','بانک‌ها'],['ins','اقساط'],['assets','دارایی‌ها'],['rep','گزارش‌ها'],['adv','پیشنهاد هوشمند']];
+const ADD={tx:[['+ درآمد',"ed('tx',0,{type:'income',date:td()})"],['+ هزینه',"ed('tx',0,{type:'expense',date:td()})"]],bud:[['+ دسته‌ی هزینه',"cedit('exp',-1)"],['+ منبع درآمد',"cedit('inc',-1)"]],banks:[['+ بانک',"ed('banks')"],['⇄ انتقال بین بانک‌ها',"xfer()"]],ins:[['+ قسط',"ed('ins')"]],assets:[['+ دارایی',"ed('assets')"]]};
+function go(v){view=v;render()}
+function render(){$('#lend').innerHTML=[...new Set(S.ins.map(i=>i.lender).filter(Boolean))].map(c=>`<option>${e(c)}</option>`).join('');$('#cinc').innerHTML=INC.map(c=>`<option>${c}</option>`).join('');$('#cexc').innerHTML=EXC.map(c=>`<option>${c}</option>`).join('');
+$('#nav').innerHTML=NAV.map(([k,l])=>`<a class="${k==view?'on':''}" onclick="go('${k}')">${l}</a>`).join('');$('#ttl').textContent=NAV.find(n=>n[0]==view)[1];
+const m=ks();
+$('#act').innerHTML=(view=='cal'?`<button onclick="nav(-1)">›</button><b>${LB[cm]}</b><button onclick="nav(1)">‹</button>`:['dash','tx','bud','ins','rep','adv'].includes(view)?`<select onchange="cm=this.value;render()">${m.map(x=>`<option value="${x}" ${x==cm?'selected':''}>${LB[x]}</option>`).join('')}</select>`:'')+(ADD[view]||[]).map(([l,f])=>`<button class=p onclick="${f}">${l}</button>`).join('');
+$('#v').innerHTML=V[view]()}
+render();
+</script>
+</body>
+</html>
